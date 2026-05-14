@@ -1,0 +1,28 @@
+# 1. CZYSZCZENIE STARYCH POWIĄZAŃ (Aby uniknąć konfliktów)
+unbind ^C main
+unbind ^X main
+unbind ^V all
+unbind ^Z main
+unbind ^U all
+
+# 2. NOWE SKRÓTY (Zgodne z Twoją prośbą)
+bind ^C copy main
+bind ^X cut main
+bind ^V paste all
+bind ^Z undo main
+bind ^U redo main
+
+# 3. PRZENIESIENIE STARYCH FUNKCJI POD INNE KLAWISZE
+# Stare Ctrl+C (Pozycja kursora) -> teraz pod Alt+C
+bind M-C cursorpos main
+
+# Stare Ctrl+X (Wyjście z programu) -> teraz pod Alt+X
+bind M-X exit main
+
+# Stare Ctrl+V (Strona w dół) -> teraz pod Alt+V
+bind M-V pagedown all
+
+# Stare Ctrl+Z (Zawieszenie programu w tle) -> teraz pod Alt+Z
+bind M-Z suspend main
+
+# Stare Ctrl+U (Wklejenie / Uncut) -> funkcja zastąpiona przez Ctrl+V
